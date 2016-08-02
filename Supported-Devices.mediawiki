@@ -1,0 +1,25 @@
+This table is incomplete. It will be updated as more devices are tested.
+
+{|
+|+'''Supported Devices'''
+|-
+|Manufacturer
+|Name
+|Supported?
+|-
+|D-Link
+|DAP-1330
+|probably?
+|-
+|D-Link
+|DAP-1520
+|yes
+|-
+|D-Link
+|DAP-1620
+|probably?
+|-
+|D-Link
+|DAP-1860
+|probably?
+|}
